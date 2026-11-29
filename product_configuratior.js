@@ -54,3 +54,10 @@ function BikeWheelStyle(){
     let newBikeImage = document.querySelector('.wheels');
     console.log(newBikeImage);
 }
+let CompareRadios = document.querySelectorAll('input[name="compare"]');
+CompareRadios.forEach(radio => {
+    radio.addEventListener('change', displayCompareTable);
+});
+function displayCompareTable{
+    let selectedRadio = 
+}

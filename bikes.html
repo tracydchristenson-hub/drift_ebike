@@ -46,6 +46,7 @@
              for product configurator on each product page. 
              Will split product page into separate pages by model ltr -->
 
+       <div class="product_detail"> 
         <section class="section product-detail" id="mountain">
             <div class="container">
                 <a href="index.html#bikes" class="back-link">&larr; Back to bikes</a>
@@ -57,11 +58,45 @@
 
                     <div>
                         <p class="eyebrow">Built For Real Life</p>
-                        <h1>Model 01</h1>
+                        <h1>Adventure Model</h1>
 
                         <p class="section-intro">
-                            Made for the daily commute, the coffee run and everything in between
+                            We call our mountain bike the Adventure model because it’s built for adventure! Its carbon frame provides both strength and flexibility to cushion the rider over rough terrain, and the trail tires provide extra grip and durability. The riser-style handlebars reduce wrist and shoulder strain on longer rides.
                         </p>
+                       <fieldset>
+                        <legend>Compare Bikes</legend>
+
+                        <input type="radio" id="utilityRadio2" name="compare" value="utility">
+                        <label for="utilityRadio2">Utility Bike</label>
+
+                        <input type="radio" id="cityRadio1" name="compare" value="city">
+                        <label for="cityRadio1">City Bike</label>
+                    </fieldset>
+                        <table id="mountain_table">
+                            <caption>Mountain Bike Specifications</caption>
+                            <tr>
+                                <th>Frame</th>
+                                <td>Sport Style</td>
+                                <td> Steel frames are classics because they can stand up to years of rough handling and carrying heavy loads. They are flexible and can absorb the impact of riding over rough terrain, helping to make the ride smoother. However, they are heavier than other bike frame materials, which can reduce speed and make uphill riding more difficult. They work well for city roads and beginner-level sport riding. They are easy to repair but take some extra care to avoid rusting.</td>
+                            </tr>
+                            <tr>
+                                <th>Handlebar</th>
+                                <td>Riser Style</td>
+                                <td>
+                                    <ul>
+                                        <li>Good for intermediate and experienced riders, less good for beginners</li>
+                                        <li>Best for hills and rough terrain, not recommended for city riding</li>
+                                        <li>Better for longer rides than short or casual rides</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Tires</th>
+                                <td>Trail Tires</td>
+                                <td>Trail tires are wider and more durable than city tires, perfect for rough terrain. The treads provide extra grip and stability. 2.25” wide.</td>
+                            </tr>
+                        </table>
+                        <table id="compare_table"></table>
                         
                         <!-- Link to Product Configurator -->
                     <div class="actions">
@@ -78,23 +113,56 @@
                 </div>
             </div>
         </section>
-        <section class="section product-detail">
+        <section class="section product-detail" id="city">
             <div class="container">
                 <a href="index.html#bikes" class="back-link">&larr; Back to bikes</a>
 
                 <div class="split product-detail">
                     <div class="detail-image">
-                        <img src="images/product-image-photo-team-model.webp" alt="Drift mountain bike concept">
+                        <img src="compare_images/urban.png" alt="Drift city bike concept">
                     </div>
 
                     <div>
                         <p class="eyebrow">Built For Real Life</p>
-                        <h1>Model 01</h1>
+                        <h1>City Model</h1>
 
                         <p class="section-intro">
-                            Made for the daily commute, the coffee run and everything in between
+                            The City bike is ideal for riders of all experience levels! Its aluminum frame is lightweight and low-maintenance, and the flat handlebars allow great control on city streets. If you’re looking for your first e-bike, this would be a great model to choose!
                         </p>
-                        
+                         <fieldset>
+                            <legend>Compare Bikes</legend>
+
+                            <input type="radio" id="utilityRadio2" name="compare" value="utility">
+                            <label for="utilityRadio2">Utility Bike</label>
+
+                            <input type="radio" id="adventureRadio1" name="compare" value="adventure">
+                            <label for="adventureRadio1">Mountain Bike</label>
+                        </fieldset>
+                        <table id="city_table">
+                            <caption>City Bike Specifications</caption>
+                            <tr>
+                                <th>Frame</th>
+                                <td>Urban Style</td>
+                                <td>The City bike is ideal for riders of all experience levels! Its aluminum frame is lightweight and low-maintenance, and the flat handlebars allow great control on city streets. If you’re looking for your first e-bike, this would be a great model to choose!</td>
+                            </tr>
+                            <tr>
+                                <th>Handlebar</th>
+                                <td>Swept Style</td>
+                                <td>
+                                    <ul>
+                                        <li>Best for beginning riders, not recommended for experienced riders</li>
+                                        <li>Best for city riding, not recommended for hills and rough terrain</li>
+                                        <li>Best for slow and casual rides, not fast rides</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Tires</th>
+                                <td>City Tires</td>
+                                <td>Even casual riders, riding mostly on paved surfaces, need tires with durability. Our City tires are sturdy enough to ride over broken glass and the small treads are great for speed and maneuverability. 1.5” wide.</td>
+                            </tr>
+                        </table>
+                        <table id="compare_table"></table>
                         <!-- Link to Product Configurator -->
                     <div class="actions">
                         <a href="#product-configurator" class="btn">
@@ -110,26 +178,59 @@
                 </div>
             </div>
         </section>
-        <section class="section product-detail">
+        <section class="section product-detail" id="utility">
             <div class="container">
                 <a href="index.html#bikes" class="back-link">&larr; Back to bikes</a>
 
                 <div class="split product-detail">
                     <div class="detail-image">
-                        <img src="images/product-image-photo-team-model.webp" alt="Drift mountain bike concept">
+                        <img src="compare_images/city.png" alt="Drift mountain bike concept">
                     </div>
 
                     <div>
                         <p class="eyebrow">Built For Real Life</p>
-                        <h1>Model 01</h1>
+                        <h1>Utility Model</h1>
 
                         <p class="section-intro">
-                            Made for the daily commute, the coffee run and everything in between
+                            Our Communter style utility bike is idea for carrying heavy loads. It’s hard-wearing and offers great control on city streets, even if those city streets get a little bumpy. Comes with our stylish and sturdy city tires.
                         </p>
-                        
+                         <fieldset>
+                            <legend>Compare Bikes</legend>
+
+                            <input type="radio" id="cityRadio2" name="compare" value="utility">
+                            <label for="cityRadio2">City Bike</label>
+
+                            <input type="radio" id="adventureRadio1" name="compare" value="adventure">
+                            <label for="adventureRadio1">Mountain Bike</label>
+                        </fieldset>
+                        <table id="mountain_table">
+                            <caption>Utility Bike Specifications</caption>
+                            <tr>
+                                <th>Frame</th>
+                                <td>cruiser</td>
+                                <td>Steel frames are classics because they can stand up to years of rough handling and carrying heavy loads. They are flexible and can absorb the impact of riding over rough terrain, helping to make the ride smoother. However, they are heavier than other bike frame materials, which can reduce speed and make uphill riding more difficult. They work well for city roads and beginner-level sport riding. They are easy to repair but take some extra care to avoid rusting.</td>
+                            </tr>
+                            <tr>
+                                <th>Handlebar</th>
+                                <td>Flat Style</td>
+                                <td>
+                                    <ul>
+                                        <li>Good for all experience levels of riders, but especially beginners and intermediate riders</li>
+                                        <li>Best for city riding, okay on hills, can be used on rough terrain but not as good as risers</li>
+                                        <li>Good for commutes and casual rides</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Tires</th>
+                                <td>Creamwall Tires</td>
+                                <td>Stylish and utilitarian, our Creamwall tires are good for longer distances or carrying heavy loads. 1.8” wide.</td>
+                            </tr>
+                        </table>
+                        <table id="compare_table"></table>
                         <!-- Link to Product Configurator -->
                     <div class="actions">
-                        <a href="#product-configurator" class="btn">
+                        <a href="customize.html" class="btn">
                             Customize Your Bike
                         </a>
 
@@ -142,124 +243,7 @@
                 </div>
             </div>
         </section>
-
-        <!-- Product Configurator Section -->
-        <section class="section section-muted" id="product-configurator">
-            <div class="container">
-
-                <p class="eyebrow">MAKE IT YOURS</p>
-                <h2>Customize Your E-Bike</h2>
-                <p class="section-intro">
-                    Build an e-bike that fits your riding style.
-                </p>
-
-                <div class="split product-detail">
-
-                    <!-- Dynamic Bike Preview -->
-                    <div class="bike-container">
-                        <ul>
-                            <li>
-                                <img src="config_images/frame_cruiser.png"
-                                    alt="Bike frame"
-                                    class="frameStyle">
-                            </li>
-                            <li>
-                                <img src="config_images/handlebar_flat.png"
-                                    alt="Bike handlebar"
-                                    class="handlebar">
-                            </li>
-                            <li>
-                                <img src="config_images/wheel_city.png"
-                                    alt="Bike wheels"
-                                    class="wheels">
-                            </li>
-                        </ul>
-                    </div>
-
-                    <!-- Product Configuration Options -->
-                    <div class="form-container">
-                        <form>
-
-                            <!-- Battery -->
-                            <fieldset>
-                                <legend>Battery</legend>
-
-                                <input type="radio" id="battery-standard"
-                                    name="battery" value="Standard" checked>
-                                <label for="battery-standard">Standard</label>
-
-                                <input type="radio" id="battery-extended"
-                                    name="battery" value="Extended Range">
-                                <label for="battery-extended">Extended Range</label>
-                            </fieldset>
-
-                            <!-- Frame Style -->
-                            <fieldset>
-                                <legend>Frame Style</legend>
-
-                                <input type="radio" id="cruiser"
-                                    name="frameStyle" value="cruiser" checked>
-                                <label for="cruiser">Cruiser</label>
-
-                                <input type="radio" id="sport"
-                                    name="frameStyle" value="sport">
-                                <label for="sport">Sport</label>
-
-                                <input type="radio" id="urban"
-                                    name="frameStyle" value="urban">
-                                <label for="urban">Urban</label>
-                            </fieldset>
-
-                            <!-- Handlebar -->
-                            <fieldset>
-                                <legend>Handlebar</legend>
-
-                                <input type="radio" id="flat"
-                                    name="handlebar" value="flat" checked>
-                                <label for="flat">Flat</label>
-
-                                <input type="radio" id="riser"
-                                    name="handlebar" value="riser">
-                                <label for="riser">Riser</label>
-
-                                <input type="radio" id="swept"
-                                    name="handlebar" value="swept">
-                                <label for="swept">Swept</label>
-                            </fieldset>
-
-                            <!-- Tires -->
-                            <fieldset>
-                                <legend>Tires</legend>
-
-                                <input type="radio" id="city"
-                                    name="wheels" value="city" checked>
-                                <label for="city">City</label>
-
-                                <input type="radio" id="creamWall"
-                                    name="wheels" value="creamwall">
-                                <label for="creamWall">Cream wall</label>
-
-                                <input type="radio" id="trail"
-                                    name="wheels" value="trail">
-                                <label for="trail">Trail</label>
-                            </fieldset>
-
-                            <!-- Dynamic Pricing -->
-                            <h2>Total Price</h2>
-                            <p id="total-price">[Dynamic price]</p>
-
-                            <p>
-                                <a href="test-ride.html" class="btn">
-                                    Schedule a Test Ride
-                                </a>
-                            </p>
-
-                        </form>
-                    </div>
-
-                </div>
-            </div>
-        </section>
+    </div>
 
 
     </main>
