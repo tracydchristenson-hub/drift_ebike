@@ -79,24 +79,133 @@
 
 
 
-        <!-- Choose Your Experience section (11/27 commented out til we get this section)
-        <section class="section" id="choose">
-            <div class="container split">
-                <div>
-                    <p class="eyebrow">FIND YOUR RIDE</p>
-                    <h2>Choose Your E-Bike Experience</h2>
-                    <p>Find the bike that fits your style</p>
-                    <a href="#bikes" class="btn">Browse Bikes</a>
-                </div>
+        <section class="section section-muted" id="choose-experience">
+            <div class="container">
 
-                <div class="feature-panel">
-                    <h3>What features matter most to you?</h3>
-                    <p>Comfort &bull; Price &bull; Range &bull; Performance</p>
-                    <p class="small-note">Used the UX/UI team's verbage but we can change what will be used to filter & refine the search later </p>
+                <p class="eyebrow">FIND YOUR RIDE</p>
+                <h2>Choose Your E-Bike Experience</h2>
+
+                <p class="section-intro">
+                    Tell us how you ride, and we'll help you find
+                    the Drift e-bike that fits your lifestyle.
+                </p>
+
+
+                <!-- E-Bike Experience Finder -->
+                <div class="experience-finder">
+                    <!-- LEFT: Preferences -->
+                    <div class="finder-preferences">
+                        <h3>Your Preferences</h3>
+
+                        <!-- Ride Experience -->
+                        <div class="finder-group">
+                            <h4>Ride Experience</h4>
+
+                            <div class="finder-options" data-group="experience">
+                                <button type="button" class="finder-option active" data-value="all">All</button>
+                                <button type="button" class="finder-option" data-value="leisure">Leisure</button>
+                                <button type="button" class="finder-option" data-value="work">Work</button>
+                                <button type="button" class="finder-option" data-value="racing">Racing</button>
+                            </div>
+                        </div>
+
+
+                        <!-- Terrain -->
+                        <div class="finder-group">
+                            <h4>Location &amp; Terrain</h4>
+
+                            <div class="finder-options" data-group="terrain">
+                                <button type="button" class="finder-option active" data-value="city">City
+                                    Streets</button>
+                                <button type="button" class="finder-option" data-value="mountain">Mountain
+                                    Trails</button>
+                            </div>
+                        </div>
+
+
+                        <!-- Purpose -->
+                        <div class="finder-group">
+                            <h4>Why Do You Ride?</h4>
+
+                            <div class="finder-options" data-group="purpose">
+                                <button type="button" class="finder-option active" data-value="commute">Work /
+                                    Commute</button>
+                                <button type="button" class="finder-option" data-value="fun">Just for Fun</button>
+                                <button type="button" class="finder-option" data-value="cargo">Cargo / Courier</button>
+                                <button type="button" class="finder-option" data-value="race">Competitive
+                                    Racing</button>
+                            </div>
+                        </div>
+
+                        <button type="button" class="finder-reset" id="finder-reset">Reset Preferences</button>
+                    </div>
+
+                    <!-- RIGHT: Recommendation -->
+                    <div class="finder-result">
+                        <p class="eyebrow">YOUR BEST MATCH</p>
+
+                        <div class="finder-result-main">
+
+                            <div class="finder-result-image">
+                                <img id="finder-bike-image" src="images/product-shot.webp"
+                                    alt="Recommended Drift electric bike">
+                            </div>
+
+
+                            <div class="finder-bike-info">
+                                <p id="finder-category">City E-Bike</p>
+                                <h3 id="finder-bike-name">Drift City</h3>
+                                <p id="finder-price" class="finder-price">$870</p>
+                            </div>
+                        </div>
+
+                        <p id="finder-description">A lightweight, low-maintenance bike designed for everyday city
+                            streets.</p>
+
+                        <div class="finder-details">
+                            <div>
+                                <h4>Why It Fits</h4>
+
+                                <ul id="finder-reasons">
+                                    <li>Great for everyday city riding.</li>
+                                </ul>
+                            </div>
+
+                            <div>
+                                <h4>Bike Details</h4>
+
+                                <dl class="finder-specs">
+                                    <div>
+                                        <dt>Battery</dt>
+                                        <dd id="finder-battery">Standard</dd>
+                                    </div>
+
+                                    <div>
+                                        <dt>Frame</dt>
+                                        <dd id="finder-frame">Urban Aluminum</dd>
+                                    </div>
+
+                                    <div>
+                                        <dt>Handlebar</dt>
+                                        <dd id="finder-handlebar">Flat</dd>
+                                    </div>
+
+                                    <div>
+                                        <dt>Tires</dt>
+                                        <dd id="finder-tires">City</dd>
+                                    </div>
+                                </dl>
+                            </div>
+                        </div>
+
+                        <div class="actions">
+                            <a href="city_bikes.html" class="btn" id="finder-view-bike">View Bike</a>
+                            <a href="#bikes" class="btn btn-light" id="finder-see-all">Explore All Bikes</a>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
-        -->
 
         <!-- E-Bikes Gallery section -->
         <section class="section section-muted" id="bikes">
