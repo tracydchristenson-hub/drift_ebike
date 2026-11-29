@@ -1,436 +1,1249 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-        content="A responsive website for up-and-coming e-bike startup Drift E-Bike Company. GIT 450 | 550">
-    <meta name="author" content="Web Dev Team GIT 450/550">
-
-    <title>Drift E-Bike Company | Home page</title>
-
-    <!-- Favicon -->
-
-    <!-- Link to External Stylesheet -->
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body id="top">
-    <!-- Skip to main content -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
-
-    <!-- Header section -->
-    <header class="site-header">
-        <div class="container header">
-            <a href="index.html" class="logo">
-                <img src="images/Drift_Logo_Dark.svg" alt="Drift Electric Bike Company — Home"></a>
-
-            <!-- Main Navigation -->
-            <nav class="site-nav" aria-label="Main Navigation">
-                <ul>
-                    <li><a href="#bikes">Bikes</a></li>
-                    <li><a href="customize.html">Customize</a></li>
-                    <li><a href="learn.html">Learn</a></li>
-                    <li><a href="test-ride.html">Test Ride</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
-
-    <!-- Main content -->
-    <main id="main-content" tabindex="-1">
-        <!-- Hero section -->
-        <section class="hero" id="home">
-            <div class="container">
-                <div class="hero-copy">
-                    <p class="eyebrow">WELCOME TO A BETTER WAY TO GET THERE</p>
-
-                    <h1>Take the scenic route.</h1>
-
-                    <p>Discover a little more on the way home.</p>
-
-                    <!-- Hero button(s) js 11/23 -->
-                    <div class="actions">
-                        <a href="#bikes" class="btn">Explore the Bikes</a>
-
-                        <a href="test-ride.html" class="btn btn-light">Book a Test Ride</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- About Drift section -->
-        <section class="section" id="about">
-            <div class="container split">
-                <div>
-                    <p class="eyebrow">ABOUT DRIFT</p>
-                    <h2>Quality. Design. Performance.</h2>
-                    <p class="section-intro">Drift e-bikes make the everyday trip easier: to work, to the store or the
-                        long way home. No tech talk, just a smooth ride.</p>
-                </div>
-
-                <!-- Drift Promo Video -->
-                <div class="about-video">
-                    <video controls playsinline preload="none" poster="images/thumbnail.webp"
-                        aria-label="Drift Electric - The Everyday Ride promo video">
-                        <source src="videos/the-everyday-ride.mp4" type="video/mp4">
-                    </video>
-                </div>
-            </div>
-        </section>
-
-
-
-        <section class="section section-muted" id="choose-experience">
-            <div class="container">
-
-                <p class="eyebrow">FIND YOUR RIDE</p>
-                <h2>Choose Your E-Bike Experience</h2>
-
-                <p class="section-intro">
-                    Tell us how you ride, and we'll help you find
-                    the Drift e-bike that fits your lifestyle.
-                </p>
-
-
-                <!-- E-Bike Experience Finder -->
-                <div class="experience-finder">
-                    <!-- LEFT: Preferences -->
-                    <div class="finder-preferences">
-                        <h3>Your Preferences</h3>
-
-                        <!-- Ride Experience -->
-                        <div class="finder-group">
-                            <h4>Ride Experience</h4>
-
-                            <div class="finder-options" data-group="experience">
-                                <button type="button" class="finder-option active" data-value="all">All</button>
-                                <button type="button" class="finder-option" data-value="leisure">Leisure</button>
-                                <button type="button" class="finder-option" data-value="work">Work</button>
-                                <button type="button" class="finder-option" data-value="racing">Racing</button>
-                            </div>
-                        </div>
-
-
-                        <!-- Terrain -->
-                        <div class="finder-group">
-                            <h4>Location &amp; Terrain</h4>
-
-                            <div class="finder-options" data-group="terrain">
-                                <button type="button" class="finder-option active" data-value="city">City
-                                    Streets</button>
-                                <button type="button" class="finder-option" data-value="mountain">Mountain
-                                    Trails</button>
-                            </div>
-                        </div>
-
-
-                        <!-- Purpose -->
-                        <div class="finder-group">
-                            <h4>Why Do You Ride?</h4>
-
-                            <div class="finder-options" data-group="purpose">
-                                <button type="button" class="finder-option active" data-value="commute">Work /
-                                    Commute</button>
-                                <button type="button" class="finder-option" data-value="fun">Just for Fun</button>
-                                <button type="button" class="finder-option" data-value="cargo">Cargo / Courier</button>
-                                <button type="button" class="finder-option" data-value="race">Competitive
-                                    Racing</button>
-                            </div>
-                        </div>
-
-                        <button type="button" class="finder-reset" id="finder-reset">Reset Preferences</button>
-                    </div>
-
-                    <!-- RIGHT: Recommendation -->
-                    <div class="finder-result">
-                        <p class="eyebrow">YOUR BEST MATCH</p>
-
-                        <div class="finder-result-main">
-
-                            <div class="finder-result-image">
-                                <img id="finder-bike-image" src="images/product-shot.webp"
-                                    alt="Recommended Drift electric bike">
-                            </div>
-
-
-                            <div class="finder-bike-info">
-                                <p id="finder-category">City E-Bike</p>
-                                <h3 id="finder-bike-name">Drift City</h3>
-                                <p id="finder-price" class="finder-price">$870</p>
-                            </div>
-                        </div>
-
-                        <p id="finder-description">A lightweight, low-maintenance bike designed for everyday city
-                            streets.</p>
-
-                        <div class="finder-details">
-                            <div>
-                                <h4>Why It Fits</h4>
-
-                                <ul id="finder-reasons">
-                                    <li>Great for everyday city riding.</li>
-                                </ul>
-                            </div>
-
-                            <div>
-                                <h4>Bike Details</h4>
-
-                                <dl class="finder-specs">
-                                    <div>
-                                        <dt>Battery</dt>
-                                        <dd id="finder-battery">Standard</dd>
-                                    </div>
-
-                                    <div>
-                                        <dt>Frame</dt>
-                                        <dd id="finder-frame">Urban Aluminum</dd>
-                                    </div>
-
-                                    <div>
-                                        <dt>Handlebar</dt>
-                                        <dd id="finder-handlebar">Flat</dd>
-                                    </div>
-
-                                    <div>
-                                        <dt>Tires</dt>
-                                        <dd id="finder-tires">City</dd>
-                                    </div>
-                                </dl>
-                            </div>
-                        </div>
-
-                        <div class="actions">
-                            <a href="city_bikes.html" class="btn" id="finder-view-bike">View Bike</a>
-                            <a href="#bikes" class="btn btn-light" id="finder-see-all">Explore All Bikes</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- E-Bikes Gallery section -->
-        <section class="section section-muted" id="bikes">
-            <div class="container">
-                <p class="eyebrow">CHECKOUT WHAT'S IN STORE</p>
-                <h2>Product Gallery</h2>
-
-                <div class="product-grid">
-                
-                <!-- Mountain Bikes -->
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/tires.webp" alt="mountain bike concept">
-                    </div>
-                    <div class="product-body">
-                        <p class="eyebrow">TRAIL / ADVENTURE</p>
-                        <h3>Mountain Bikes</h3>
-                        <p>Built for the road less traveled.</p>
-                        <a href="bikes.html#mountain" class="product-link">View Bike</a>
-                    </div>
-                </article>
-
-                <!-- City Bikes -->
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/product-shot.webp" alt="product shot of e-bike from photo/vid team">
-                    </div>
-                    <div class="product-body">
-                        <p class="eyebrow">CITY / LEISURE</p>
-                        <h3>City Bike</h3>
-                        <p>Designed for the everyday ride.</p>
-                        <a href="bikes.html#city" class="product-link">View Bike</a>
-                    </div>
-                </article>
-
-                <!-- Utility Bikes -->
-                <article class="product-card">
-                    <div class="product-image">
-                        <img src="images/speedometer.webp" alt="Utility concept bike">
-                    </div>
-                    <div class="product-body">
-                        <p class="eyebrow">WORK / UTILITY</p>
-                        <h3>Utility Bike</h3>
-                        <p>Perfect for running errands or handling deliveries.</p>
-                        <a href="bikes.html#utility" class="product-link">View Bike</a>
-                    </div>
-                </article>
-
-                    <!-- Mountain Bikes -->
-                    <article class="product-card">
-                        <div class="product-image">
-                            <img src="images/tires.webp" alt="mountain bike concept">
-                        </div>
-                        <div class="product-body">
-                            <p class="eyebrow">TRAIL / ADVENTURE</p>
-                            <h3>Mountain Bikes</h3>
-                            <p>Built for the road less traveled.</p>
-                            <a href="mountain_bikes.html" class="product-link">View Bike</a>
-                        </div>
-                    </article>
-
-                    <!-- City Bikes -->
-                    <article class="product-card">
-                        <div class="product-image">
-                            <img src="images/product-shot.webp" alt="product shot of e-bike from photo/vid team">
-                        </div>
-                        <div class="product-body">
-                            <p class="eyebrow">CITY / LEISURE</p>
-                            <h3>City</h3>
-                            <p>Designed for the everyday ride.</p>
-                            <a href="city_bikes.html" class="product-link">View Bike</a>
-                        </div>
-                    </article>
-
-                    <!-- Utility Bikes -->
-                    <article class="product-card">
-                        <div class="product-image">
-                            <img src="images/speedometer.webp" alt="Utility concept bike">
-                        </div>
-                        <div class="product-body">
-                            <p class="eyebrow">WORK / UTILITY</p>
-                            <h3>Utility</h3>
-                            <p>Perfect for running errands or handling deliveries.</p>
-                            <a href="utility_bikes.html" class="product-link">View Bike</a>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <!-- Adding "Our Philosophy Section" from UX/UI wireframe -->
-        <section class="section" id="philosophy">
-            <div class="container">
-                <div class="philosophy-panel">
-                    <h2>Beautifully simple. Built for real life.</h2>
-
-                    <a href="learn.html" class="product-link">Our philosophy &rarr;</a>
-                </div>
-            </div>
-        </section>
-
-
-
-        <!-- Information and Test Ride section 
-             Removed the placeholder to create two sections to match the wireframe from UX/UI js 11/24 
-        -->
-        <section class="section section-muted" id="learn">
-            <div class="container">
-
-                <p class="eyebrow">NEW TO E-BIKES?</p>
-                <h2>The basics, without the jargon</h2>
-
-                <div class="education-grid">
-
-                    <!-- Battery & Charging article -->
-                    <article class="product-card education-featured">
-                        <div class="product-body">
-                            <h3>Battery &amp; Charging</h3>
-
-                            <p class="education-stat">25 to 55 mi</p>
-                            <p>Per charge, about 5 days of commuting.</p>
-
-                            <p class="education-stat">Recharges 3 to 6 hrs</p>
-                            <p>To full from a normal outlet.</p>
-
-                            <a href="learn.html#battery" class="product-link">Read More &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- How E-Bikes Work-->
-                    <article class="product-card">
-                        <div class="product-image">
-                            <img src="images/pedals-free-image.webp" alt="Pedal assist feature" loading="lazy">
-                        </div>
-
-                        <div class="product-body">
-                            <h3>How e-bikes work</h3>
-                            <p>Pedal assist in 2 minutes</p>
-
-                            <a href="learn.html#pedal-assist" class="product-link">Read More &rarr;</a>
-                        </div>
-                    </article>
-
-                    <!-- E-Bike maintenance -->
-                    <article class="product-card">
-                        <div class="product-image">
-                            <img src="images/e-bikeCleaning.webp" alt=" image of person cleaning e-bike" loading="lazy">
-                        </div>
-
-                        <div class="product-body">
-                            <h3>Easy maintenance</h3>
-                            <p>a 10-minute monthly check</p>
-
-                            <a href="learn.html#maintenance" class="product-link">Read More &rarr;
-                            </a>
-                        </div>
-                    </article>
-
-                    <!-- Benefits of City Riding -->
-                    <article class="product-card">
-                        <div class="product-image">
-                            <img src="images/woman-riding-bike-city.webp"
-                                alt="Cyclist riding an electric bike in the city" loading="lazy">
-                        </div>
-
-                        <div class="product-body">
-                            <h3>Why ride in the city</h3>
-                            <p>Time, money and less traffic</p>
-
-                            <a href="learn.html#city-riding" class="product-link">Read More &rarr;</a>
-                        </div>
-                    </article>
-
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Information and Test Ride section -->
-        <section class="section" id="info">
-            <div class="container split test-ride-promo">
-
-                <!-- Test Ride Promo Image -->
-                <div class="test-ride-image">
-                    <img src="images/test-ride.webp" alt="person riding a Drift E-bike" loading="lazy">
-                </div>
-
-                <div class="test-ride-copy">
-                    <h2>Feel the difference on your own route.</h2>
-                    <p class="section-intro">Free 30-minute test rides at [X] locations around [City]. Pick a spot, pick
-                        a time, and we'll have your bike ready.</p>
-
-                    <div class="actions">
-                        <a href="test-ride.html" class="btn">Schedule a Test Ride</a>
-                    </div>
-
-                </div>
-
-            </div>
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container footer-inner">
-            <p>&copy; 2026 Drift Electric Bike Company. Web Dev Team, GIT 450/550. </p>
-            <label for="email">Email</label>
-            <input type="email" name="email" id="email" placeholder="you@example.com" required>
-        </div>
-
-        <!-- btt -->
-        <a href="#top" class="btt btn">Back to top ↑</a>
-    </footer>
-
-    <!-- Javascript Link -->
-    <script src="script.js" defer></script>
-    <script src="bike_finder.js"></script>
-</body>
-
-</html>
-
-
-<!-- georgia headers & arial for the body -->
+
+style.css
+100%
+/* Typography Imports /25
+    removed since we're using Georgia & aria which are system fonts */
+
+
+/* Drift Electric Bike Company Project
+   GIT 450/550 Fall Session B - 66376 | 72329
+   WebDev Team, 2026
+*/
+
+/* CSS SYSTEM */
+@layer reset, tokens, base, layout, components, utilities, states, overrides;
+
+/* RESET ------------------------------------------ */
+@layer reset {
+
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    /* accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+    }
+}
+
+/* Design Tokens -------------------------------- */
+@layer tokens {
+    :root {
+        /* NEW COLORS */
+        --color-primary: #233E35;
+        /* primary brand forest green */
+        --color-primary-hover: #355548;
+        /* muted forest hover color */
+        --color-secondary: #FFD1AA;
+        /* peach secondary accent */
+        --color-text: #233E35;
+        /* body text */
+        --color-text-muted: #60733D;
+        /* secondary text */
+        --color-bg: #F5F4EE;
+        /* page background */
+        --color-surface: #F5F4EE;
+        /* alternate sections and cards */
+        --color-hero: #233E35;
+        /* hero section background */
+        --color-border: #60733D;
+        /* borders for headers, buttons, and cards */
+        --color-focus: #233E35;
+        /* keyboard focus */
+        --color-white: #FFFFFF;
+        /* white product image backgrounds */
+        --color-moss-light: #C4D1A5;
+        /* accessible moss text on forest background */
+
+
+        /* TYPOGRAPHY */
+        --font-body: Arial, sans-serif;
+        --font-heading: Georgia, serif;
+        --text-sm: 0.875rem;
+        --text-base: clamp(1.0825rem, 1rem + 0.25vw, 1.2rem);
+        --text-lg: clamp(1.35rem, 1.15rem + 0.5vw, 1.5rem);
+        --text-xl: clamp(1.75rem, 1.4rem + 1vw, 2.375rem);
+        --text-2xl: clamp(2.25rem, 1.8rem + 2vw, 3.375rem);
+        --font-weight-semibold: 600;
+        --font-weight-bold: 700;
+        --line-height-tight: 1.2;
+        --line-height-normal: 1.5;
+
+        /* SPACING */
+        --space-sm: 0.75rem;
+        --space-md: 1.25rem;
+        --space-lg: 2rem;
+        --space-xl: 3rem;
+
+        /* SHAPE */
+        --radius-md: 0.5rem;
+        --radius-lg: 0.75rem;
+    }
+}
+
+/* Base -------------------------------- */
+@layer base {
+    body {
+        background: var(--color-bg);
+        color: var(--color-text);
+        font-family: var(--font-body);
+        font-size: var(--text-base);
+        line-height: var(--line-height-normal);
+    }
+
+    h1,
+    h2,
+    h3 {
+        font-family: var(--font-heading);
+        line-height: var(--line-height-tight);
+    }
+
+    h1 {
+        font-size: var(--text-2xl);
+    }
+
+    h2 {
+        font-size: var(--text-xl);
+    }
+
+    h3 {
+        font-size: var(--text-lg);
+    }
+
+    p {
+        margin-top: var(--space-sm);
+        font-size: var(--text-base);
+    }
+
+    a {
+        color: var(--color-primary);
+        text-decoration: none;
+    }
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+    a:focus-visible {
+        outline: 3px solid var(--color-focus);
+        outline-offset: 3px;
+    }
+}
+
+/* Layout -------------------------------- */
+@layer layout {
+
+    /* CONTAINER */
+    .container {
+        width: min(100% - 2rem, 1280px);
+        margin-inline: auto;
+    }
+
+    /* GRID */
+    .hero-grid,
+    .split {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: var(--space-xl);
+    }
+
+    .product-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: var(--space-lg);
+        margin-top: var(--space-lg);
+    }
+
+    /* HEADER AND FOOTER */
+    .header,
+    .footer-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-lg);
+    }
+
+    .site-nav ul {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        flex-wrap: wrap;
+        gap: var(--space-md);
+    }
+
+    /* SECTIONS */
+    .section {
+        padding: var(--space-xl) 0;
+    }
+
+    .section-muted {
+        background: var(--color-surface);
+    }
+
+    .align-start,
+    .product-detail {
+        align-items: start;
+    }
+
+    /* PRODUCT CONFIGURATOR RESPONSIVENESS */
+    .product-detail:has(.bike-container) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: clamp(1rem, 4vw, 3rem);
+        align-items: start;
+    }
+
+    .product-detail .bike-container,
+    .product-detail .form-container {
+        min-width: 0;
+        width: 100%;
+    }
+
+    /* Homepage Education Grid */
+    .education-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    /* Homepage - Our philosophy section */
+    .philosophy-panel {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: var(--space-md);
+    }
+
+    /* RESPONSIVE LAYOUT */
+    @media (max-width: 900px) {
+        .header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .site-nav ul {
+            justify-content: flex-start;
+        }
+
+        /* added responsive tablet/mobile layout for p. config. */
+        .product-detail:has(.bike-container) {
+            grid-template-columns: 1fr;
+            gap: var(--space-lg);
+        }
+
+        /* homepage education-grid tablet */
+        .education-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        } 
+    }
+
+    @media (max-width: 768px) {
+
+        .hero-grid {
+            gap: var(--space-md);
+            padding-block: var(--space-lg);
+            min-height: auto;
+        }
+
+        .hero-grid,
+        .split {
+            grid-template-columns: 1fr;
+        }
+
+        .product-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (max-width: 520px) {
+        .product-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .site-nav ul {
+            gap: var(--space-sm);
+        }
+
+        .education-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .philosophy-panel {
+            align-items: flex-start;
+            flex-direction: column;
+        }
+    }
+}
+
+/* COMPONENTS -------------------------------- */
+@layer components {
+
+    /* ACCESSIBILITY */
+    .skip-link {
+        position: absolute;
+        top: -100px;
+        left: 12px;
+        padding: var(--space-sm);
+        background: var(--color-bg);
+        z-index: 10;
+    }
+
+    .skip-link:focus {
+        top: 12px;
+    }
+
+    /* HEADER */
+    .site-header {
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .header {
+        min-height: 80px;
+        padding-block: var(--space-md);
+    }
+
+    .logo {
+        color: var(--color-text);
+        font-family: var(--font-heading);
+        font-size: var(--text-lg);
+        font-weight: var(--font-weight-bold);
+        text-decoration: none;
+    }
+
+    .logo img {
+        display: block;
+        width: 130px;
+        height: auto;
+    }
+
+    /* matching the UX/UI team's underline + adding animated underline js 11/24 */
+    .site-nav a {
+        color: var(--color-text);
+        font-size: var(--text-base);
+        font-weight: var(--font-weight-semibold);
+        position: relative;
+        text-decoration: none;
+    }
+
+    .site-nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -12px;
+        width: 100%;
+        height: 3px;
+        background-color: currentColor;
+        
+        /* animation */ 
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.4s ease;
+    }
+
+    /* hover/keyboard focus states */
+    .site-nav a:hover::after,
+    .site-nav a:focus-visible::after {
+        transform: scaleX(1);
+    }
+
+    /* keeps the underline on the page the user is at */
+    .site-nav a[aria-current="page"]::after {
+        transform: scaleX(1);
+    }
+
+    /* reduced motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        .site-nav a::after {
+            transition: none;
+        }
+    }
+
+    /* doing the same thing to the back links & view bike links */
+    .back-link,
+    .product-link {
+        position: relative;
+        display: inline-block;
+        text-decoration: none;
+    }
+
+    .back-link::after,
+    .product-link::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: -12px;
+        width: 100%;
+        height: 2px;
+        background-color: currentColor;
+
+        /* animations */
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: transform 0.4s ease;
+    }
+
+    /* hover/keyboard focus states */
+    .back-link:hover::after,
+    .back-link:focus-visible::after,
+    .product-link:hover::after,
+    .product-link:focus-visible::after {
+        transform: scaleX(1);
+    }
+
+    /* reduced motion accessibility */
+    @media (prefers-reduced-motion: reduce) {
+        .back-link::after,
+        .product-link::after {
+            transition: none;
+        }
+    }
+
+    /* HERO */
+    .hero {
+        background: var(--color-hero);
+        background-image: url("images/hero-mockup.webp");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        aspect-ratio: 8 / 3;
+        display: grid;
+        align-items: center;
+    }
+
+    .hero-copy {
+        max-width: 40%;
+        padding-block: var(--space-xl);
+    }
+
+    .hero-copy h1{
+        text-wrap: balance;
+        max-width: none;
+        font-family: var(--font-heading);
+        font-style: italic;
+        font-size: clamp(2rem, 4.5vw, 6rem);
+        line-height: var(--line-height-tight);
+        color: var(--color-secondary)
+    }
+
+    .hero-copy>p:not(.eyebrow) {
+        color: var(--color-bg);
+        max-width: 470px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-height: 370px;
+        object-fit: contain;
+    }
+
+    .hero .btn {
+        background-color: #FFD1AA;
+        color: #233E35;
+        border-color: #FFD1AA;
+    }
+
+    .hero .btn-light {
+        background-color: #233E35;
+        color: #F5F4EE;
+        border: 1px solid #F5F4EE;
+    }
+
+    /* responsive hero banner 11/27 */
+    @media (max-width: 900px) {
+        .hero {
+            background: var(--color-hero);
+            aspect-ratio: auto;
+            min-height: auto;
+            padding: 0;
+            grid-template-columns: minmax(0, 1fr);
+        }
+
+        .hero-grid {
+            grid-template-columns: minmax(0, 1fr);
+            padding-block: var(--space-lg);
+            min-height: auto;
+        }
+
+        .hero-copy {
+            width: 100%;
+            max-width: 100%;
+            min-width: 0;
+            padding-block: var(--space-lg);
+            padding-inline: var(--space-sm);
+        }
+
+        .hero-copy h1 {
+            font-size: var(--text-2xl);
+        }
+
+        .hero::after {
+            content: "";
+            display: block;
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            background-image: url("images/hero-biker.png");
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+    }
+
+    @media (max-width: 520px) {
+
+        /* responsive hero banner buttons */
+        .hero .actions {
+            flex-direction: column;
+            align-items: stretch;
+            gap: var(--space-sm);
+        }
+
+        .hero .btn {
+            width: 100%;
+            min-width: 0;
+            padding: var(--space-sm) var(--space-md);
+            text-align: center;
+        }
+    }
+
+    /* BUTTONS */
+    .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-sm);
+        margin-top: var(--space-lg);
+    }
+
+    .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: var(--space-sm) var(--space-lg);
+        border-radius: var(--radius-md);
+        background: var(--color-text);
+        color: var(--color-bg);
+        font-weight: var(--font-weight-bold);
+    }
+
+    .btn-light {
+        background: var(--color-bg);
+        color: var(--color-text);
+        border: 1px solid var(--color-border);
+    }
+
+    /* TEXT */
+    .eyebrow {
+        color: var(--color-border);
+        font-size: var(--text-sm);
+        font-weight: var(--font-weight-bold);
+        letter-spacing: 0.1em;
+        margin-bottom: var(--space-sm);
+    }
+
+    .hero .eyebrow {
+        color: var(--color-secondary);
+    }
+    
+
+    .section-intro {
+        max-width: 670px;
+        color: var(--color-text-muted);
+        margin-bottom: var(--space-lg);
+    }
+
+    /* Bikes page paragraph text change */
+    #product-detail .section-intro,
+    #product-configurator .section-intro {
+        color: var(--color-primary);
+    }
+
+    .small-note {
+        color: var(--color-text-muted);
+        font-size: var(--text-sm);
+        margin-top: var(--space-md);
+    }
+
+    /* PRODUCT CARDS */
+    .product-card {
+        background: var(--color-bg);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        overflow: hidden;
+    }
+
+    .product-image {
+        background: var(--color-bg);               /* changed the background to white per prof. suggestions */
+        padding: var(--space-md);
+    }
+
+    .product-image img {
+        width: 100%;
+        height: 220px;
+        object-fit: contain;
+    }
+
+    .product-body {
+        padding: var(--space-lg);
+    }
+
+    .product-link,
+    .back-link {
+        display: inline-block;
+        margin-top: var(--space-md);
+        font-weight: var(--font-weight-bold);
+    }
+
+    .back-link {
+        margin-bottom: var(--space-lg);
+    }
+    /* bikes page styles */
+    .compare_table {
+    display: none;
+}
+.table-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.table-container table {
+    flex: 1;
+    min-width: 0;
+    width: 50%;
+    border-collapse: collapse;
+}
+.product_detail {
+    position: relative;
+    width: 100%;
+}
+
+.product_detail section {
+    display: none;
+}
+
+.product_detail section:target {
+    display: block;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    vertical-align: top;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+th {
+    width: 20%;
+}
+
+td:nth-child(2) {
+    width: 25%;
+}
+
+td:nth-child(3) {
+    width: 55%;
+}
+
+td ul {
+    padding-left: 15px;
+    margin: 0;
+    list-style-type: disc;
+}
+
+td li {
+    margin-bottom: 5px;
+}
+
+    /* FEATURE PANELS */
+    .feature-panel {
+        background: var(--color-bg);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        padding: var(--space-lg);
+    }
+
+    /* Homepage - Education Cards 11/24 */
+    .education-grid .product-card {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .education-grid .product-image {
+        aspect-ratio: 16 / 9;
+        height: auto;
+        overflow: hidden;
+    }
+
+    .education-grid .product-image img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .education-grid .product-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        gap: 0.75rem;
+    }
+
+    .education-grid h3 {
+        font-size: var(--text-lg);
+        text-wrap: balance;
+    }
+
+    .education-grid .product-link {
+        align-self: flex-start;
+        margin-top: auto;
+    }
+
+    /* battery & charging card */
+    .education-featured {
+        background-color: var(--color-primary);
+        color: var(--color-bg);
+    }
+
+    .education-featured .product-body {
+        background-color: transparent;
+    }
+
+    .education-featured h3,
+    .education-featured p,
+    .education-featured .product-link {
+        color: var(--color-bg);
+    }
+
+    .education-featured .education-stat {
+        font-size: var(--text-xl);
+        font-weight: var(--font-weight-bold);
+        line-height: var(--line-height-tight);
+        margin-top: var(--space-sm);
+    }
+
+    .education-featured .product-link:hover {
+        color: var(--color-bg);
+    }
+
+    /* Homepage - Test Ride promo thingy 11/25 */
+    .test-ride-promo {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: center;
+        gap: var(--space-lg);
+    }
+
+    .test-ride-image {
+        min-width: 0;
+        border-radius: 0.75rem;
+        overflow: hidden;
+    }
+
+    .test-ride-image img {
+        display: block;
+        width: 100%;
+        height: auto;  
+    }
+
+    .test-ride-copy {
+        min-width: 0;
+    }
+
+    .test-ride-copy h2 {
+        text-wrap: balance;
+    }
+
+    .test-ride-copy .actions {
+        margin-top: var(--space-md);
+    }
+
+    @media (max-width: 768px) {
+        .test-ride-promo {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* homepage - our philosophy section */
+    .philosophy-panel {
+        background: var(--color-bg);
+        color: var(--color-text);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        padding: var(--space-lg);
+    }
+
+    .philosophy-panel h2 {
+        font-size: var(--text-lg);
+    }
+
+    .philosophy-panel .product-link {
+        margin-top: 0;
+    }
+
+    /* choose your e-bike experience btn spacing */
+    #choose .btn {
+        margin-top: var(--space-md);
+    }
+
+    /* everyday ride video */
+    .about-video {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .about-video video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+        border-radius: var(--radius-md);
+        background-color: var(--color-text);
+        cursor: pointer;
+    }
+
+
+
+  
+.productConfigurator {
+    display: flex;
+    gap: 20px
+}
+
+.bike-container {
+    position: relative;
+    flex: 1;
+    height: 500px;
+    background: var(--color-bg);     /* added white product bg per prof. suggestions */
+    border-radius: var(--radius-lg);
+    padding: var(--space-lg);
+}
+
+.bike-container ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.bike-container li {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.bike-container img {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+.form-container {
+    flex: 1;  
+}
+fieldset {
+    border: none;
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: var(--space-xl);
+    margin-top: var(--space-md);
+}
+input[type="radio"] {
+    appearance: none;
+    padding: var(--space-sm) var(--space-md);
+}
+ input[type="radio"] + label {
+    border-radius: var(--radius-md);
+    background: var(--color-moss-light);
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    padding: var(--space-sm) var(--space-md);
+    cursor: pointer;  /* added a pointer for the selections */ 
+}
+ input[type="radio"] + label:hover , input[type="radio"]:checked + label {
+    background: var(--color-primary);
+    color: var(--color-bg);
+}
+legend{
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-sm);
+}
+
+    /* Responsive image */
+    .product-detail .bike-container {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        padding: var(--space-md);
+        overflow: hidden;
+    }
+
+    .product-detail .bike-container ul {
+        position: relative;
+        width: 100%;
+        height: 100%;
+    }
+
+    .product-detail .bike-container li {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .product-detail .bike-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+    /* responsive radio inputs */
+    .form-container fieldset {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--space-md);
+        width: 100%;
+        min-width: 0;
+        height: auto;
+        margin-top: var(--space-md);
+        margin-bottom: var(--space-lg);
+    }
+
+    /* hide radio inputs but keeping accessibility */
+    .form-container input[type="radio"] {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: 0;
+        opacity: 0;
+    }
+
+    /* Configurator option labels */
+    .form-container input[type="radio"] {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        max-width: 100%;
+        padding: var(--space-md) var(--space-md);
+        text-align: center;
+        line-height: var(--line-height-normal);
+    }
+
+    /* fieldset headings */
+    .form-container legend {
+        font-weight: var(--font-weight-bold);
+        margin-bottom: var(--space-md);
+    }
+
+    /* keyboard accessibility */
+    .form-container input[type="radio"]:focus-visible + label {
+        outline: 3px solid var(--color-focus);
+        outline-offset: 3px;
+    }
+
+    /* mobile sizing */
+    @media (max-width: 520px) {
+        .form-container input[type="radio"] + label {
+            flex: 1 1 auto;
+            padding: var(--space-md);
+            font-size: var(--text-sm);
+        }
+
+        .form-container .btn {
+            width: 100%;
+            text-align: center;
+        }
+    }
+
+
+    /* CALENDAR PLACEHOLDER                   // commented out since no longer needed
+    .calendar-placeholder {
+        background: var(--color-surface);
+        border: 2px solid var(--color-border);
+        border-radius: var(--radius-lg);
+        padding: var(--space-lg);
+        margin-top: var(--space-lg);
+        text-align: center;
+    } */
+
+   /* INFO PAGE - styles added by TC Nov. 19 - may be changed as necessary */
+
+   #about h3 {
+      margin-top: 15px;
+   }
+   /* Adds a little extra spacing above the headings for e-bike parts on Info page - TC */
+
+   .question {
+      font-weight: bold;
+      color: var(--color-primary);
+   }
+   /* Makes question text in the FAQs section bold and same color as headings on page - TC */
+
+    /* FOOTER */
+    .site-footer {
+        background: var(--color-text);
+        color: var(--color-bg);
+        padding: var(--space-lg) 0;
+        font-size: var(--text-sm);
+    }
+
+    .footer-link {
+        color: var(--color-bg);
+        white-space: nowrap;
+    }
+}
+
+/* UTILITIES -------------------------------- */
+@layer utilities {
+    /* helper classes */
+}
+
+/* STATES ----------------------------------- */
+@layer states {
+    .btn:hover {
+        background: var(--color-primary-hover);
+        color: var(--color-bg);
+        text-decoration: none;
+    }
+
+    .btn-light:hover {
+        background: var(--color-primary);
+        color: var(--color-bg);
+        border-color: var(--color-primary);
+    }
+
+    .hero .btn-light:hover {
+        background: var(--color-white);
+        color: var(--color-primary);
+        border-color: var(--color-white);
+    }
+
+    .site-nav a:hover {
+        color: var(--color-primary);
+    }
+
+    /* hero buttons keyboard focus */
+    .hero .btn:focus-visible {
+        outline: 3px solid var(--color-bg);
+        outline-offset: 4px;
+    }
+}
+
+/* OVERRIDES -------------------------------- */
+@layer overrides {
+
+    /* Location Selection */
+    .location-options {
+        display: grid;
+        gap: var(--space-sm);
+        margin-top: var(--space-lg);
+    }
+
+    .location-card {
+        display: flex;
+        flex-direction: column;
+        gap: 0.25rem;
+
+        width: 100%;
+        padding: var(--space-md);
+
+        border: 2px solid var(--color-border);
+        border-radius: var(--radius-md);
+
+        background: var(--color-primary);
+        color: var(--color-bg);
+
+        font: inherit;
+        text-align: left;
+        cursor: pointer;
+    }
+
+    .location-card strong {
+        font-family: var(--font-heading);
+        font-size: var(--text-lg);
+    }
+
+    .location-card span {
+        color: var(--color-moss-light);
+    }
+
+
+    /* Date Selection */
+    #test-date {
+        width: 100%;
+        padding: var(--space-sm);
+        margin-top: var(--space-md);
+
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+
+        background: var(--color-bg);
+        color: var(--color-text);
+
+        font: inherit;
+    }
+
+
+    /* Time Selection */
+    .time-slots {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-sm);
+        margin-top: var(--space-md);
+    }
+
+    .time-slot {
+        width: 100%;
+        min-height: 48px;
+        padding: var(--space-sm);
+
+        border: 2px solid var(--color-border);
+        border-radius: var(--radius-md);
+
+        background: var(--color-primary);
+        color: var(--color-bg);
+
+        font: inherit;
+        font-weight: var(--font-weight-semibold);
+
+        cursor: pointer;
+    }
+
+
+    /* Booking Form */
+    #booking-form {
+        margin-top: var(--space-lg);
+    }
+
+    #booking-form label {
+        display: block;
+        margin-top: var(--space-md);
+
+        font-weight: var(--font-weight-semibold);
+        text-align: left;
+    }
+
+    #booking-form input,
+    #booking-form select,
+    #booking-form textarea {
+        width: 100%;
+        padding: var(--space-sm);
+        margin-top: var(--space-sm);
+
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+
+        background: var(--color-bg);
+        color: var(--color-text);
+
+        font: inherit;
+    }
+
+    #booking-form textarea {
+        resize: vertical;
+    }
+
+    #booking-form .btn {
+        border: 0;
+        margin-top: var(--space-md);
+        cursor: pointer;
+    }
+
+
+    /* Selected States */
+    .location-card.is-selected,
+    .time-slot.is-selected {
+        border-color: var(--color-primary);
+        background: var(--color-primary);
+        color: var(--color-bg);
+        box-shadow: inset 0 0 0 3px var(--color-bg);
+    }
+
+
+    /* Booked Time */
+    .time-slot.is-booked,
+    .time-slot:disabled {
+        background: var(--color-surface);
+        color: var(--color-text-muted);
+
+        cursor: not-allowed;
+        opacity: 0.65;
+    }
+
+
+    /* Hover */
+    .location-card:hover,
+    .time-slot:not(:disabled):hover {
+        background: var(--color-primary-hover);
+        border-color: var(--color-primary);
+    }
+
+
+    /* Keyboard Focus */
+    .location-card:focus-visible,
+    .time-slot:focus-visible,
+    #test-date:focus-visible,
+    #booking-form input:focus-visible,
+    #booking-form select:focus-visible,
+    #booking-form textarea:focus-visible {
+        outline: 3px solid var(--color-focus);
+        outline-offset: 3px;
+    }
+
+
+    /* Responsive */
+    @media (max-width: 520px) {
+        .time-slots {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    #scheduling-message {
+        margin-bottom: 1rem;
+        line-height: var(--line-height-normal);
+    }
+
+    #date-section {
+        margin-top: 1rem;
+        padding: 0;
+    }
+
+    #date-section label {
+        display: block;
+        position: static;
+        background: transparent;
+        padding: 0;
+        margin: 0 0 0.5rem;
+        border: none;
+        border-radius: 0;
+        line-height: var(--line-height-normal);
+        text-align: left;
+        cursor: default;
+    }  
+}
+Displaying style.css.
