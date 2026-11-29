@@ -614,6 +614,22 @@
         margin-bottom: var(--space-lg);
     }
     /* bikes page styles */
+    .compare_table {
+    display: none;
+}
+.table-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.table-container table {
+    flex: 1;
+    min-width: 0;
+    width: 50%;
+    border-collapse: collapse;
+}
 .product_detail {
     position: relative;
     width: 100%;

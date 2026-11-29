@@ -66,12 +66,13 @@
                        <fieldset>
                         <legend>Compare Bikes</legend>
 
-                        <input type="radio" id="utilityRadio2" name="compare" value="utility">
-                        <label for="utilityRadio2">Utility Bike</label>
+                        <input type="radio" id="mountainUtility" name="compare-mountain" value="utility">
+                        <label for="mountainUtility">Utility Bike</label>
 
-                        <input type="radio" id="cityRadio1" name="compare" value="city">
-                        <label for="cityRadio1">City Bike</label>
+                        <input type="radio" id="mountainCity" name="compare-mountain" value="city">
+                        <label for="mountainCity">City Bike</label>
                     </fieldset>
+                    <div class="table-container">
                         <table id="mountain_table">
                             <caption>Mountain Bike Specifications</caption>
                             <tr>
@@ -96,7 +97,8 @@
                                 <td>Trail tires are wider and more durable than city tires, perfect for rough terrain. The treads provide extra grip and stability. 2.25” wide.</td>
                             </tr>
                         </table>
-                        <table id="compare_table"></table>
+                        <table class="compare_table"></table>
+                        </div>
                         
                         <!-- Link to Product Configurator -->
                     <div class="actions">
@@ -132,12 +134,13 @@
                          <fieldset>
                             <legend>Compare Bikes</legend>
 
-                            <input type="radio" id="utilityRadio2" name="compare" value="utility">
-                            <label for="utilityRadio2">Utility Bike</label>
+                            <input type="radio" id="cityUtility" name="compare-city" value="utility">
+                            <label for="cityUtility">Utility Bike</label>
 
-                            <input type="radio" id="adventureRadio1" name="compare" value="adventure">
-                            <label for="adventureRadio1">Mountain Bike</label>
+                            <input type="radio" id="cityMountain" name="compare-city" value="mountain">
+                            <label for="cityMountain">Mountain Bike</label>
                         </fieldset>
+                        <div class="table-container">
                         <table id="city_table">
                             <caption>City Bike Specifications</caption>
                             <tr>
@@ -162,7 +165,8 @@
                                 <td>Even casual riders, riding mostly on paved surfaces, need tires with durability. Our City tires are sturdy enough to ride over broken glass and the small treads are great for speed and maneuverability. 1.5” wide.</td>
                             </tr>
                         </table>
-                        <table id="compare_table"></table>
+                        <table class="compare_table"></table>
+                        </div>
                         <!-- Link to Product Configurator -->
                     <div class="actions">
                         <a href="#product-configurator" class="btn">
@@ -197,13 +201,14 @@
                          <fieldset>
                             <legend>Compare Bikes</legend>
 
-                            <input type="radio" id="cityRadio2" name="compare" value="utility">
-                            <label for="cityRadio2">City Bike</label>
+                            <input type="radio" id="utilityCity" name="compare-utility" value="city">
+                            <label for="utilityCity">City Bike</label>
 
-                            <input type="radio" id="adventureRadio1" name="compare" value="adventure">
-                            <label for="adventureRadio1">Mountain Bike</label>
+                            <input type="radio" id="utilityMountain" name="compare-utility" value="mountain">
+                            <label for="utilityMountain">Mountain Bike</label>
                         </fieldset>
-                        <table id="mountain_table">
+                        <div class="table-container">
+                        <table id="utility_table">
                             <caption>Utility Bike Specifications</caption>
                             <tr>
                                 <th>Frame</th>
@@ -227,7 +232,8 @@
                                 <td>Stylish and utilitarian, our Creamwall tires are good for longer distances or carrying heavy loads. 1.8” wide.</td>
                             </tr>
                         </table>
-                        <table id="compare_table"></table>
+                        <table class="compare_table"></table>
+                        </div>
                         <!-- Link to Product Configurator -->
                     <div class="actions">
                         <a href="customize.html" class="btn">

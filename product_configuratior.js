@@ -54,10 +54,30 @@ function BikeWheelStyle(){
     let newBikeImage = document.querySelector('.wheels');
     console.log(newBikeImage);
 }
-let CompareRadios = document.querySelectorAll('input[name="compare"]');
-CompareRadios.forEach(radio => {
-    radio.addEventListener('change', displayCompareTable);
+// Select all comparison radio buttons
+let compareRadios = document.querySelectorAll('input[name^="compare-"]');
+
+// Add an event listener to each radio button
+compareRadios.forEach(function(radio) {
+    radio.addEventListener("change", function() {
+        displayCompareTable(this);
+    });
 });
-function displayCompareTable{
-    let selectedRadio = 
+
+function displayCompareTable(selectedRadio) {
+
+    // Find the section containing the selected radio
+    let currentSection = selectedRadio.closest("section");
+
+    // Find the comparison table in that section
+    let compareTable = currentSection.querySelector(".compare_table");
+
+    // Find the selected bike's table
+    let selectedTable = document.getElementById(selectedRadio.value + "_table");
+
+    // Copy the selected bike's table into the comparison table
+    compareTable.innerHTML = selectedTable.innerHTML;
+
+    // Display the comparison table
+    compareTable.style.display = "table";
 }
