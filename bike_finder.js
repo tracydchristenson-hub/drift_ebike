@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "City Bike",
             category: "City E-Bike",
             price: 870,
-            link: "city_bikes.html",
+            link: "bikes.html#city",
             image: "images/product-shot.webp",
 
             description:
@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "Utility Bike",
             category: "Utility E-Bike",
             price: 1075,
-            link: "utility_bikes.html",
+            link: "bikes.html#utility",
             image: "images/speedometer.webp",
 
             description:
@@ -60,7 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
             name: "Adventure Mountain Bike",
             category: "Mountain E-Bike",
             price: 1200,
-            link: "mountain_bikes.html",
+            link: "bikes.html#mountain",
             image: "images/tires.webp",
 
             description:
