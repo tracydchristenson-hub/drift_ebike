@@ -668,6 +668,65 @@
     .back-link {
         margin-bottom: var(--space-lg);
     }
+    /* bikes page styles */
+    .compare_table {
+    display: none;
+}
+.table-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    width: 100%;
+}
+
+.table-container table {
+    flex: 1;
+    min-width: 0;
+    width: 50%;
+    border-collapse: collapse;
+}
+.product_detail {
+    position: relative;
+    width: 100%;
+}
+
+.product_detail section {
+    display: none;
+}
+
+.product_detail section:target {
+    display: block;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    vertical-align: top;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+th {
+    width: 20%;
+}
+
+td:nth-child(2) {
+    width: 25%;
+}
+
+td:nth-child(3) {
+    width: 55%;
+}
+
+td ul {
+    padding-left: 15px;
+    margin: 0;
+    list-style-type: disc;
+}
+
+td li {
+    margin-bottom: 5px;
+}
 
     /* FEATURE PANELS */
     .feature-panel {
@@ -842,6 +901,41 @@
         min-height: 44px;
         padding: var(--space-sm) var(--space-md);
 
+.bike-container img {
+    width: 100%;
+    height: auto;
+    position: relative;
+}
+.form-container {
+    flex: 1;  
+}
+fieldset {
+    border: none;
+    width: fit-content;
+    height: fit-content;
+    margin-bottom: var(--space-xl);
+    margin-top: var(--space-md);
+}
+input[type="radio"] {
+    appearance: none;
+    padding: var(--space-sm) var(--space-md);
+}
+ input[type="radio"] + label {
+    border-radius: var(--radius-md);
+    background: var(--color-moss-light);
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    padding: var(--space-sm) var(--space-md);
+    cursor: pointer;  /* added a pointer for the selections */ 
+}
+ input[type="radio"] + label:hover , input[type="radio"]:checked + label {
+    background: var(--color-primary);
+    color: var(--color-bg);
+}
+legend{
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--space-sm);
+}
         border: 1px solid var(--color-primary);
         border-radius: var(--radius-md);
 

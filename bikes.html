@@ -46,22 +46,59 @@
              for product configurator on each product page. 
              Will split product page into separate pages by model ltr -->
 
-        <section class="section" id="product-detail">
+       <div class="product_detail"> 
+        <section class="section product-detail" id="mountain">
             <div class="container">
                 <a href="index.html#bikes" class="back-link">&larr; Back to bikes</a>
 
                 <div class="split product-detail">
                     <div class="detail-image">
-                        <img src="images/product-image-photo-team-model.webp" alt="Drift mountain bike concept">
+                        <img src="compare_images/mountain.png" alt="Drift mountain bike concept">
                     </div>
 
                     <div>
                         <p class="eyebrow">Built For Real Life</p>
-                        <h1>Model 01</h1>
+                        <h1>Adventure Model</h1>
 
                         <p class="section-intro">
-                            Made for the daily commute, the coffee run and everything in between
+                            We call our mountain bike the Adventure model because it’s built for adventure! Its carbon frame provides both strength and flexibility to cushion the rider over rough terrain, and the trail tires provide extra grip and durability. The riser-style handlebars reduce wrist and shoulder strain on longer rides.
                         </p>
+                       <fieldset>
+                        <legend>Compare Bikes</legend>
+
+                        <input type="radio" id="mountainUtility" name="compare-mountain" value="utility">
+                        <label for="mountainUtility">Utility Bike</label>
+
+                        <input type="radio" id="mountainCity" name="compare-mountain" value="city">
+                        <label for="mountainCity">City Bike</label>
+                    </fieldset>
+                    <div class="table-container">
+                        <table id="mountain_table">
+                            <caption>Mountain Bike Specifications</caption>
+                            <tr>
+                                <th>Frame</th>
+                                <td>Sport Style</td>
+                                <td> Steel frames are classics because they can stand up to years of rough handling and carrying heavy loads. They are flexible and can absorb the impact of riding over rough terrain, helping to make the ride smoother. However, they are heavier than other bike frame materials, which can reduce speed and make uphill riding more difficult. They work well for city roads and beginner-level sport riding. They are easy to repair but take some extra care to avoid rusting.</td>
+                            </tr>
+                            <tr>
+                                <th>Handlebar</th>
+                                <td>Riser Style</td>
+                                <td>
+                                    <ul>
+                                        <li>Good for intermediate and experienced riders, less good for beginners</li>
+                                        <li>Best for hills and rough terrain, not recommended for city riding</li>
+                                        <li>Better for longer rides than short or casual rides</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Tires</th>
+                                <td>Trail Tires</td>
+                                <td>Trail tires are wider and more durable than city tires, perfect for rough terrain. The treads provide extra grip and stability. 2.25” wide.</td>
+                            </tr>
+                        </table>
+                        <table class="compare_table"></table>
+                        </div>
                         
                         <!-- Link to Product Configurator -->
                     <div class="actions">
@@ -78,124 +115,141 @@
                 </div>
             </div>
         </section>
-
-        <!-- Product Configurator Section -->
-        <section class="section section-muted" id="product-configurator">
+        <section class="section product-detail" id="city">
             <div class="container">
-
-                <p class="eyebrow">MAKE IT YOURS</p>
-                <h2>Customize Your E-Bike</h2>
-                <p class="section-intro">
-                    Build an e-bike that fits your riding style.
-                </p>
+                <a href="index.html#bikes" class="back-link">&larr; Back to bikes</a>
 
                 <div class="split product-detail">
-
-                    <!-- Dynamic Bike Preview -->
-                    <div class="bike-container">
-                        <ul>
-                            <li>
-                                <img src="config_images/frame_cruiser.png"
-                                    alt="Bike frame"
-                                    class="frameStyle">
-                            </li>
-                            <li>
-                                <img src="config_images/handlebar_flat.png"
-                                    alt="Bike handlebar"
-                                    class="handlebar">
-                            </li>
-                            <li>
-                                <img src="config_images/wheel_city.png"
-                                    alt="Bike wheels"
-                                    class="wheels">
-                            </li>
-                        </ul>
+                    <div class="detail-image">
+                        <img src="compare_images/urban.png" alt="Drift city bike concept">
                     </div>
 
-                    <!-- Product Configuration Options -->
-                    <div class="form-container">
-                        <form>
+                    <div>
+                        <p class="eyebrow">Built For Real Life</p>
+                        <h1>City Model</h1>
 
-                            <!-- Battery -->
-                            <fieldset>
-                                <legend>Battery</legend>
+                        <p class="section-intro">
+                            The City bike is ideal for riders of all experience levels! Its aluminum frame is lightweight and low-maintenance, and the flat handlebars allow great control on city streets. If you’re looking for your first e-bike, this would be a great model to choose!
+                        </p>
+                         <fieldset>
+                            <legend>Compare Bikes</legend>
 
-                                <input type="radio" id="battery-standard"
-                                    name="battery" value="Standard" checked>
-                                <label for="battery-standard">Standard</label>
+                            <input type="radio" id="cityUtility" name="compare-city" value="utility">
+                            <label for="cityUtility">Utility Bike</label>
 
-                                <input type="radio" id="battery-extended"
-                                    name="battery" value="Extended Range">
-                                <label for="battery-extended">Extended Range</label>
-                            </fieldset>
+                            <input type="radio" id="cityMountain" name="compare-city" value="mountain">
+                            <label for="cityMountain">Mountain Bike</label>
+                        </fieldset>
+                        <div class="table-container">
+                        <table id="city_table">
+                            <caption>City Bike Specifications</caption>
+                            <tr>
+                                <th>Frame</th>
+                                <td>Urban Style</td>
+                                <td>The City bike is ideal for riders of all experience levels! Its aluminum frame is lightweight and low-maintenance, and the flat handlebars allow great control on city streets. If you’re looking for your first e-bike, this would be a great model to choose!</td>
+                            </tr>
+                            <tr>
+                                <th>Handlebar</th>
+                                <td>Swept Style</td>
+                                <td>
+                                    <ul>
+                                        <li>Best for beginning riders, not recommended for experienced riders</li>
+                                        <li>Best for city riding, not recommended for hills and rough terrain</li>
+                                        <li>Best for slow and casual rides, not fast rides</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Tires</th>
+                                <td>City Tires</td>
+                                <td>Even casual riders, riding mostly on paved surfaces, need tires with durability. Our City tires are sturdy enough to ride over broken glass and the small treads are great for speed and maneuverability. 1.5” wide.</td>
+                            </tr>
+                        </table>
+                        <table class="compare_table"></table>
+                        </div>
+                        <!-- Link to Product Configurator -->
+                    <div class="actions">
+                        <a href="#product-configurator" class="btn">
+                            Customize Your Bike
+                        </a>
 
-                            <!-- Frame Style -->
-                            <fieldset>
-                                <legend>Frame Style</legend>
-
-                                <input type="radio" id="cruiser"
-                                    name="frameStyle" value="cruiser" checked>
-                                <label for="cruiser">Cruiser</label>
-
-                                <input type="radio" id="sport"
-                                    name="frameStyle" value="sport">
-                                <label for="sport">Sport</label>
-
-                                <input type="radio" id="urban"
-                                    name="frameStyle" value="urban">
-                                <label for="urban">Urban</label>
-                            </fieldset>
-
-                            <!-- Handlebar -->
-                            <fieldset>
-                                <legend>Handlebar</legend>
-
-                                <input type="radio" id="flat"
-                                    name="handlebar" value="flat" checked>
-                                <label for="flat">Flat</label>
-
-                                <input type="radio" id="riser"
-                                    name="handlebar" value="riser">
-                                <label for="riser">Riser</label>
-
-                                <input type="radio" id="swept"
-                                    name="handlebar" value="swept">
-                                <label for="swept">Swept</label>
-                            </fieldset>
-
-                            <!-- Tires -->
-                            <fieldset>
-                                <legend>Tires</legend>
-
-                                <input type="radio" id="city"
-                                    name="wheels" value="city" checked>
-                                <label for="city">City</label>
-
-                                <input type="radio" id="creamWall"
-                                    name="wheels" value="creamwall">
-                                <label for="creamWall">Cream wall</label>
-
-                                <input type="radio" id="trail"
-                                    name="wheels" value="trail">
-                                <label for="trail">Trail</label>
-                            </fieldset>
-
-                            <!-- Dynamic Pricing -->
-                            <h2>Total Price</h2>
-                            <p id="total-price">[Dynamic price]</p>
-
-                            <p>
-                                <a href="test-ride.html" class="btn">
-                                    Schedule a Test Ride
-                                </a>
-                            </p>
-
-                        </form>
+                        <a href="test-ride.html" class="btn btn-light">
+                            Schedule a Test Ride
+                        </a>
                     </div>
 
+                    </div>
                 </div>
             </div>
         </section>
+        <section class="section product-detail" id="utility">
+            <div class="container">
+                <a href="index.html#bikes" class="back-link">&larr; Back to bikes</a>
+
+                <div class="split product-detail">
+                    <div class="detail-image">
+                        <img src="compare_images/city.png" alt="Drift mountain bike concept">
+                    </div>
+
+                    <div>
+                        <p class="eyebrow">Built For Real Life</p>
+                        <h1>Utility Model</h1>
+
+                        <p class="section-intro">
+                            Our Communter style utility bike is idea for carrying heavy loads. It’s hard-wearing and offers great control on city streets, even if those city streets get a little bumpy. Comes with our stylish and sturdy city tires.
+                        </p>
+                         <fieldset>
+                            <legend>Compare Bikes</legend>
+
+                            <input type="radio" id="utilityCity" name="compare-utility" value="city">
+                            <label for="utilityCity">City Bike</label>
+
+                            <input type="radio" id="utilityMountain" name="compare-utility" value="mountain">
+                            <label for="utilityMountain">Mountain Bike</label>
+                        </fieldset>
+                        <div class="table-container">
+                        <table id="utility_table">
+                            <caption>Utility Bike Specifications</caption>
+                            <tr>
+                                <th>Frame</th>
+                                <td>cruiser</td>
+                                <td>Steel frames are classics because they can stand up to years of rough handling and carrying heavy loads. They are flexible and can absorb the impact of riding over rough terrain, helping to make the ride smoother. However, they are heavier than other bike frame materials, which can reduce speed and make uphill riding more difficult. They work well for city roads and beginner-level sport riding. They are easy to repair but take some extra care to avoid rusting.</td>
+                            </tr>
+                            <tr>
+                                <th>Handlebar</th>
+                                <td>Flat Style</td>
+                                <td>
+                                    <ul>
+                                        <li>Good for all experience levels of riders, but especially beginners and intermediate riders</li>
+                                        <li>Best for city riding, okay on hills, can be used on rough terrain but not as good as risers</li>
+                                        <li>Good for commutes and casual rides</li>
+                                    </ul>
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>Tires</th>
+                                <td>Creamwall Tires</td>
+                                <td>Stylish and utilitarian, our Creamwall tires are good for longer distances or carrying heavy loads. 1.8” wide.</td>
+                            </tr>
+                        </table>
+                        <table class="compare_table"></table>
+                        </div>
+                        <!-- Link to Product Configurator -->
+                    <div class="actions">
+                        <a href="customize.html" class="btn">
+                            Customize Your Bike
+                        </a>
+
+                        <a href="test-ride.html" class="btn btn-light">
+                            Schedule a Test Ride
+                        </a>
+                    </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
 
 
     </main>
